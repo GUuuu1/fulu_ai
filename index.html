@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="福禄AI·京韵葫——AI赋能非遗葫芦艺术，让传统纹样在当代生活中焕发新生。">
+  <title>福禄AI·京韵葫｜非遗数字体验平台</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="返回首页">
+      <span class="brand-seal">福</span>
+      <span><strong>福禄AI</strong><small>京韵葫</small></span>
+    </a>
+    <nav aria-label="主导航">
+      <a href="#creation">AI纹样</a><a href="#ar">AR试戴</a><a href="#culture">非遗学堂</a><a href="#booking">工坊预约</a>
+    </nav>
+    <a class="header-cta" href="#creation">开始创作 <span>↗</span></a>
+    <button class="menu-button" aria-label="打开菜单" aria-expanded="false"><i></i><i></i></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-grain"></div>
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span></span> 非遗 × 人工智能 × 京津文化</p>
+        <h1>一念成纹<br><em>福禄</em>入画</h1>
+        <p class="hero-lead">以人工智能唤醒传统纹样，让每一只葫芦都承载独属于你的东方祝愿。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#creation">生成专属纹样 <span>→</span></a>
+          <button class="text-button" data-scroll="#culture"><span class="play">▶</span> 探索非遗故事</button>
+        </div>
+        <div class="hero-metrics">
+          <div><strong>300<sup>+</sup></strong><span>传统纹样语义</span></div>
+          <div><strong>24<sup>h</sup></strong><span>AI非遗小先生</span></div>
+          <div><strong>2<sup>城</sup></strong><span>京津体验工坊</span></div>
+        </div>
+      </div>
+      <div class="hero-art reveal" aria-label="葫芦纹样艺术插图">
+        <div class="sun-disc"></div>
+        <div class="cloud cloud-one">⌁⌁⌁</div><div class="cloud cloud-two">⌁⌁</div>
+        <div class="gourd-art">
+          <div class="gourd-stem"></div>
+          <div class="gourd-upper"><span>❦</span></div>
+          <div class="gourd-lower"><div class="gourd-pattern"><span>福</span></div></div>
+          <div class="gourd-tassel">┃<br>╱│╲</div>
+        </div>
+        <div class="art-caption"><span>非遗新生</span><small>INTANGIBLE HERITAGE REIMAGINED</small></div>
+      </div>
+      <a class="scroll-cue" href="#features"><span></span>向下探索</a>
+    </section>
+
+    <section class="features section" id="features">
+      <header class="section-heading reveal"><p>FOUR EXPERIENCES</p><h2>科技为桥，<span>四艺新生</span></h2><div>从线上灵感到线下创作，完整连接非遗文化与当代生活。</div></header>
+      <div class="feature-grid">
+        <a class="feature-card red reveal" href="#creation"><span class="feature-index">壹</span><div class="feature-icon">纹</div><h3>AI纹样生成</h3><p>一句灵感，生成适配葫芦曲面的专属纹样与文化寓意。</p><span class="feature-link">即刻创作 →</span></a>
+        <a class="feature-card gold reveal" href="#ar"><span class="feature-index">贰</span><div class="feature-icon">观</div><h3>AR虚拟试戴</h3><p>打开镜头，直观看见葫芦饰品上身后的真实比例与效果。</p><span class="feature-link">开始试戴 →</span></a>
+        <a class="feature-card ink reveal" href="#culture"><span class="feature-index">叁</span><div class="feature-icon">知</div><h3>非遗智能问答</h3><p>从东昌雕刻到京津民俗，随时与非遗小先生对话。</p><span class="feature-link">问问先生 →</span></a>
+        <a class="feature-card green reveal" href="#booking"><span class="feature-index">肆</span><div class="feature-icon">作</div><h3>DIY定制预约</h3><p>线上完成构思和预约，到店亲手把一份祝愿刻进时光。</p><span class="feature-link">预约体验 →</span></a>
+      </div>
+    </section>
+
+    <section class="creation section" id="creation">
+      <div class="creation-copy reveal">
+        <p class="section-kicker">AI PATTERN STUDIO</p><h2>你的灵感，<br>由传统<em>重新讲述</em></h2>
+        <p>输入一个意象、一句祝愿或一个人的名字，AI 将传统纹样语义与葫芦器形结合，生成可供匠人制作的设计草稿。</p>
+        <ol><li><span>01</span>写下灵感与祝愿</li><li><span>02</span>选择传统纹样风格</li><li><span>03</span>生成图案与文化解读</li></ol>
+      </div>
+      <div class="studio-card reveal">
+        <div class="studio-header"><span>福禄纹样工坊</span><small>AI CREATIVE LAB · BETA</small></div>
+        <label for="pattern-idea">写下你的灵感</label>
+        <div class="idea-box"><textarea id="pattern-idea" maxlength="40" placeholder="例如：雨燕穿过祥云，送给远行的朋友……"></textarea><span><b id="idea-count">0</b>/40</span></div>
+        <div class="idea-chips"><span>试试：</span><button>雨燕祥云</button><button>玉兰如意</button><button>莲花锦鲤</button></div>
+        <label>选择纹样风格</label>
+        <div class="style-options" role="radiogroup">
+          <button class="active" data-style="祥云" data-symbol="云"><i>☁</i><span>京韵祥云</span></button>
+          <button data-style="缠枝莲" data-symbol="莲"><i>❀</i><span>缠枝莲</span></button>
+          <button data-style="瑞兽" data-symbol="祥"><i>◇</i><span>瑞兽纹</span></button>
+          <button data-style="花鸟" data-symbol="燕"><i>⌁</i><span>花鸟意趣</span></button>
+        </div>
+        <button class="button primary generate-button" id="generate-pattern"><span class="button-text">生成我的专属纹样</span><span class="loading-text">正在推演纹样与寓意…</span></button>
+      </div>
+      <div class="pattern-result" id="pattern-result" aria-live="polite">
+        <div class="result-visual"><canvas id="pattern-canvas" width="720" height="720"></canvas></div>
+        <div class="result-copy"><span class="result-tag">智能生成 · 每次构图不同</span><h3 id="result-title">雨燕穿过祥云</h3><p class="result-style" id="result-style">京韵祥云 · 葫芦适配纹样</p><div class="meaning"><strong>纹样寓意</strong><p id="result-meaning"></p></div><div class="result-actions"><button class="button outline" id="regenerate-pattern">换一版构图</button><button class="button outline" id="download-pattern">下载纹样</button><a class="button primary" href="#booking">预约制作</a></div></div>
+      </div>
+    </section>
+
+    <section class="ar-section section" id="ar">
+      <div class="ar-demo reveal">
+        <div class="phone-frame">
+          <div class="phone-screen">
+            <video id="camera-video" autoplay playsinline muted></video>
+            <canvas id="ar-canvas"></canvas>
+            <div class="camera-placeholder"><div class="portrait">人</div><p>开启摄像头体验虚拟试戴</p></div>
+            <div class="face-oval"></div>
+            <div class="camera-top">AR 实时试戴 <span id="ar-state">待开启</span></div>
+            <div class="ar-products" aria-label="选择试戴款式"><button class="active" data-ar-style="祥云纳福" data-ar-color="#9b3035">祥云</button><button data-ar-style="鎏金缠枝" data-ar-color="#c39442">鎏金</button><button data-ar-style="黛青雨燕" data-ar-color="#375b5b">黛青</button></div>
+            <button id="camera-button">开启识别</button>
+          </div>
+        </div>
+        <div class="ar-badge"><strong>AR</strong><span>无需下载<br>即开即用</span></div>
+      </div>
+      <div class="ar-copy reveal"><p class="section-kicker">VIRTUAL TRY-ON</p><h2>未见实物，<br>先见<em>心动</em></h2><p>利用浏览器摄像头与实时视觉叠加，直观看见葫芦耳饰、挂件的佩戴比例，让线上选择更真实、更从容。</p><div class="ar-points"><div><span>◎</span><p><strong>实时预览</strong><small>跟随镜头查看佩戴效果</small></p></div><div><span>◇</span><p><strong>多款切换</strong><small>不同器形与纹样随心试</small></p></div><div><span>▣</span><p><strong>一键留影</strong><small>保存试戴画面分享灵感</small></p></div></div><button class="button dark" id="ar-start">现在试试看 →</button></div>
+    </section>
+
+    <section class="culture section" id="culture">
+      <header class="section-heading light reveal"><p>HERITAGE KNOWLEDGE</p><h2>一纹一刻，皆有<em>来处</em></h2><div>让古老技艺不再艰深，让每一次好奇都有温度的回应。</div></header>
+      <div class="culture-layout">
+        <article class="daily-card reveal"><div class="daily-number">今日<br><strong>一葫</strong></div><div class="daily-content"><span>AUG · 17</span><h3>葫芦为何象征“福禄”？</h3><p>葫芦与“福禄”谐音，藤蔓绵延、籽实繁多，也寄托着兴旺绵延的美好祝愿。</p><button class="text-link" data-open-article>读一段非遗故事 →</button></div><div class="daily-watermark">福</div></article>
+        <div class="chat-card reveal">
+          <div class="chat-header"><div class="chat-avatar">葫</div><div><strong>非遗小先生</strong><small><i></i> AI 知识库在线</small></div><span>···</span></div>
+          <div class="chat-messages" id="chat-messages"><div class="message ai"><span>葫</span><p>你好呀！关于葫芦雕刻、传统纹样或京津民俗，都可以问我。</p></div></div>
+          <div class="chat-suggestions"><button>祥云纹有什么寓意？</button><button>东昌雕刻有什么特点？</button></div>
+          <form class="chat-input" id="chat-form"><input id="chat-question" placeholder="问一个非遗问题……" autocomplete="off"><button aria-label="发送">↑</button></form>
+        </div>
+      </div>
+      <div class="story-grid">
+        <article class="story-card reveal"><span>东昌技艺</span><h3>一把刻刀里的<br>方寸乾坤</h3><p>从选材到刻制，认识东昌葫芦雕刻的核心工序。</p><button data-story="craft">阅读全文 →</button></article>
+        <article class="story-card reveal"><span>京津民俗</span><h3>传统纹样中的<br>吉祥密码</h3><p>祥云、缠枝莲、海水江崖，各自藏着怎样的祝愿？</p><button data-story="pattern">阅读全文 →</button></article>
+        <article class="story-card reveal"><span>器物美学</span><h3>如何为葫芦<br>选择合适纹样</h3><p>顺着器形做设计，让图案在曲面上自然生长。</p><button data-story="design">阅读全文 →</button></article>
+      </div>
+    </section>
+
+    <section class="booking section" id="booking">
+      <div class="booking-copy reveal"><p class="section-kicker">OFFLINE WORKSHOP</p><h2>把灵感，<br><em>刻进时光里</em></h2><p>线上选好方案，线下跟随匠人完成属于你的葫芦作品。从构思到落刀，让一次体验成为一份可以带走的记忆。</p><div class="workshop-tabs"><button class="active" data-shop="北京·前门体验工坊" data-address="北京市东城区前门文化街区">北京 · 前门</button><button data-shop="天津·古文化街工坊" data-address="天津市南开区古文化街">天津 · 古文化街</button></div><div class="workshop-address"><span>⌖</span><div><strong id="shop-name">北京·前门体验工坊</strong><small id="shop-address">北京市东城区前门文化街区</small></div></div></div>
+      <form class="booking-form reveal" id="booking-form">
+        <div class="form-heading"><span>预约体验</span><small>预计用时 2—3 小时</small></div>
+        <div class="form-grid"><label>体验日期<input type="date" id="booking-date" required></label><label>到店时间<select id="booking-time"><option>10:00</option><option>14:00</option><option>16:30</option></select></label><label>创作方式<select id="booking-style"><option>使用AI纹样方案</option><option>现场自由创作</option><option>匠人协助设计</option></select></label><label>体验人数<select id="booking-people"><option>1 人</option><option>2 人</option><option>3 人</option><option>4 人</option></select></label><label>您的称呼<input id="booking-name" placeholder="请输入姓名" required></label><label>手机号码<input id="booking-phone" type="tel" maxlength="11" placeholder="用于接收预约确认" required></label></div>
+        <label class="agreement"><input type="checkbox" required checked> 我已阅读并同意体验预约须知</label><button class="button primary booking-submit" type="submit">提交预约 <span>→</span></button>
+      </form>
+    </section>
+  </main>
+
+  <footer><div class="footer-brand"><span class="brand-seal">福</span><div><strong>福禄AI · 京韵葫</strong><small>让非遗在指尖新生</small></div></div><p>东昌葫芦雕刻 × 京津民俗文化 × 人工智能</p><a href="#top">回到顶部 ↑</a><small class="copyright">© 2026 福禄AI·京韵葫 · 网站功能演示版</small></footer>
+
+  <div class="modal" id="article-modal" aria-hidden="true"><div class="modal-backdrop" data-close></div><article class="modal-panel"><button class="modal-close" data-close>×</button><span class="modal-category">非遗故事</span><h2 id="modal-title"></h2><div class="modal-ornament">— ❦ —</div><p id="modal-body"></p></article></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
